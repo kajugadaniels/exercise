@@ -186,7 +186,7 @@ export function ScheduleExerciseDialog({
         <form className={styles.form} onSubmit={handleSubmit}>
           <header className={styles.header}>
             <span className={styles.headerIcon} aria-hidden="true">
-              <Icon icon={CalendarAdd01Icon} size={22} />
+              <Icon icon={CalendarAdd01Icon} size={24} />
             </span>
             <div className={styles.headingGroup}>
               <h2 className={styles.title} id={titleId}>
